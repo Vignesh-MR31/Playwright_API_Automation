@@ -1,11 +1,32 @@
 {
-  "firstname": "Jim",
-  "lastname": "Brown",
-  "totalprice": 111,
-  "depositpaid": true,
-  "bookingdates": {
-    "checkin": "2018-01-01",
-    "checkout": "2019-01-01"
-  },
-  "additionalneeds": "Breakfast"
+    "data": {
+        "firstname": "Jim",
+        "lastname": "Brown",
+        "totalprice": 111,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2018-01-01",
+            "checkout": "2019-01-01"
+        },
+        "additionalneeds": "Breakfast"
+    },
+    "tokenCredential": {
+        "username": "admin",
+        "password": "password123"
+    },
+    "partialUpdate":{
+        "firstname": "Vicky",
+        "lastname": "Tester"
+    },
+    "updateData": {
+        "firstname": "Updated",
+        "lastname": "User",
+        "totalprice": 212,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2028-01-01",
+            "checkout": "2029-01-01"
+        },
+        "additionalneeds": "Dinner"
+    }
 }

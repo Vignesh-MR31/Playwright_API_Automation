@@ -11,7 +11,7 @@ const requestPayload = JSON.parse(fs.readFileSync(jsonFile,"utf-8"));
 test(`Verify the create booking API response using static request payload`, async ({
   request,
 }) => {
-  const response = await request.post(`${URL}/booking`, {data: requestPayload});
+  const response = await request.post(`${URL}/booking`, {data: requestPayload.data});
   //console.log(response);
 
   //For getting the response body we can use .json
@@ -33,7 +33,7 @@ test(`Verify the create booking API response using static request payload`, asyn
   //Verify the bookingdates Object
   const bookingDates = await responseBody.booking.bookingdates;
   await expect(bookingDates).toMatchObject({
-    checkin: requestPayload.bookingdates.checkin,
-    checkout: requestPayload.bookingdates.checkout
+    checkin: requestPayload.data.bookingdates.checkin,
+    checkout: requestPayload.data.bookingdates.checkout
   });
 });
