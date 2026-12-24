@@ -14,7 +14,7 @@
         "username": "admin",
         "password": "password123"
     },
-    "partialUpdate":{
+    "partialUpdate": {
         "firstname": "Vicky",
         "lastname": "Tester"
     },
@@ -28,5 +28,48 @@
             "checkout": "2029-01-01"
         },
         "additionalneeds": "Dinner"
+    },
+    "schema": {
+        "type": "object",
+        "properties": {
+            "firstname": {
+                "type": "string"
+            },
+            "lastname": {
+                "type": "string"
+            },
+            "totalprice": {
+                "type": "number"
+            },
+            "depositpaid": {
+                "type": "boolean"
+            },
+            "bookingdates": {
+                "type": "object",
+                "properties": {
+                    "checkin": {
+                        "type": "string"
+                    },
+                    "checkout": {
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "checkin",
+                    "checkout"
+                ]
+            },
+            "additionalneeds": {
+                "type": "string"
+            }
+        },
+        "required": [
+            "firstname",
+            "lastname",
+            "totalprice",
+            "depositpaid",
+            "bookingdates",
+            "additionalneeds"
+        ]
     }
 }
